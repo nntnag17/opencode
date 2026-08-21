@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="calculator">
+    <div class="display">
+      <div class="expression"></div>
+      <div class="result" aria-live="polite">0</div>
+    </div>
+    <div class="buttons">
+      <button class="btn-action" data-value="clear" data-type="action">C</button>
+      <button class="btn-action" data-value="sign" data-type="action" aria-label="toggle sign">±</button>
+      <button class="btn-action" data-value="percent" data-type="action" aria-label="percent">%</button>
+      <button class="btn-operator" data-value="/" data-type="operator" aria-label="divide">÷</button>
+
+      <button class="btn-digit" data-value="7" data-type="digit">7</button>
+      <button class="btn-digit" data-value="8" data-type="digit">8</button>
+      <button class="btn-digit" data-value="9" data-type="digit">9</button>
+      <button class="btn-operator" data-value="*" data-type="operator" aria-label="multiply">×</button>
+
+      <button class="btn-digit" data-value="4" data-type="digit">4</button>
+      <button class="btn-digit" data-value="5" data-type="digit">5</button>
+      <button class="btn-digit" data-value="6" data-type="digit">6</button>
+      <button class="btn-operator" data-value="-" data-type="operator" aria-label="subtract">−</button>
+
+      <button class="btn-digit" data-value="1" data-type="digit">1</button>
+      <button class="btn-digit" data-value="2" data-type="digit">2</button>
+      <button class="btn-digit" data-value="3" data-type="digit">3</button>
+      <button class="btn-operator" data-value="+" data-type="operator">+</button>
+
+      <button class="btn-digit span-two" data-value="0" data-type="digit">0</button>
+      <button class="btn-digit" data-value="." data-type="action">.</button>
+      <button class="btn-equals" data-value="equals" data-type="action">=</button>
+    </div>
+  </div>
+</body>
+</html>
